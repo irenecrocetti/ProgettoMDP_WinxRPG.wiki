@@ -10,5 +10,13 @@ Il codice applicativo è nel package `it.unicam.cs.mpgc.rpg130573`, organizzato 
 
 La logica di gioco non dipende da JavaFX: i casi d'uso sono esposti da servizi e controller applicativi, mentre la UI li invoca e ne presenta i risultati. La persistenza è isolata dietro interfacce, così da poter cambiare il supporto senza modificare il dominio.
 
-La documentazione è articolata nelle seguenti sezioni:
+## Indice 
 
+La documentazione è articolata nelle seguenti sezioni:
+1. Funzionalità;
+2. Architettura e responsabilità;
+3. Classi e interfacce;
+4. Organizzazione dei dati e persistenza;
+5. Estensioni future;
+6. Dichiarazione d'uso di strumenti AI;
+7. Appendice: dati di gioco.
